@@ -1,16 +1,15 @@
-&#x20;\<p align="center">   \<img src="./cover.png" alt="Mohammad Ali Haidari" width="100%" /> \</p>
 
-\<h1 align="center">Hi 👋, I'm Mohammad Ali Haidari\</h1>
+![Mohammad Ali Haidari Cover](./cover.png)
 
-\<h3 align="center">💻 Full-Stack Developer | 📱 Mobile Application Developer\</h3>
+# 👋 Hi, I'm Mohammad Ali Haidari
 
-\<p align="center">
-&#x20; Building modern web and mobile applications with a focus on clean code, scalable systems, and practical solutions.
-\</p>
+### 💻 Full-Stack Developer | 📱 Mobile Application Developer
+
+Building modern web and mobile applications with a focus on clean code, scalable systems, and practical solutions.
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 Computer Science Student at Gharjistan University, Kabul
 - 💼 Full-Stack Developer at Kabul Innovation Center (KIC)
@@ -23,44 +22,36 @@
 
 ---
 
-### 💻 Tech Stack
+## 💻 Tech Stack
 
-**🖥️ Frontend Development**
+### 🖥️ Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap)" /> \</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap)
 
-**⚙️ Backend Development**
+### ⚙️ Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=php,laravel,nodejs,express](https://skillicons.dev/icons?i=php,laravel,nodejs,express)" /> \</p>
+![Backend](https://skillicons.dev/icons?i=php,laravel,nodejs,express)
 
-**🗄️ Databases**
+### 🗄️ Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb](https://skillicons.dev/icons?i=mysql,postgres,mongodb)" />
-\</p>
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb)
 
-**📱 Mobile Development**
+### 📱 Mobile Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase](https://skillicons.dev/icons?i=flutter,dart,firebase)" />
-\</p>
+![Mobile](https://skillicons.dev/icons?i=flutter,dart,firebase)
 
-**🎨 UI / UX**
+### 🎨 UI / UX
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=figma,ps](https://skillicons.dev/icons?i=figma,ps)" />
-&#x20; \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)" />
-\</p>
+![Design](https://skillicons.dev/icons?i=figma,ps)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-**🔧 Tools & Platforms**
+### 🔧 Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman)
 
 ---
 
-### 💼 Professional Experience
+## 💼 Professional Experience
 
 - **Full-Stack Developer** — ACBAR Management Information System, KIC
 - **Full-Stack Developer** — Haifa E-Commerce & Marketplace, KIC
@@ -71,7 +62,7 @@
 
 ---
 
-### 🏆 Achievements & Competitions
+## 🏆 Achievements & Competitions
 
 - 🏅 Competitive Programming Competition — MCIT, Afghanistan (2026)
 - 💻 ICPC Asia Kabul Regional Contest, 8th Edition (2025)
@@ -80,34 +71,26 @@
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=alihaidari079&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=alihaidari079\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=alihaidari079&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=alihaidari079\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alihaidari079&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="65%" src="[https://streak-stats.demolab.com?user=alihaidari079&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=alihaidari079\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alihaidari079&layout=compact&theme=tokyonight&hide_border=true)
 
----
-
-### 🌐 Connect With Me
-
-\<p align="center">
-&#x20; \<a href="mailto\:malihaidari2023\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/alihaidari079](https://github.com/alihaidari079)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/mohammad-ali-haidari-9a6572302](https://linkedin.com/in/mohammad-ali-haidari-9a6572302)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://wa.me/93793472918](https://wa.me/93793472918)">
-&#x20;   \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=alihaidari079&theme=tokyonight&hide_border=true)
 
 ---
 
-### 🧠 Developer Mindset
+## 🌐 Connect With Me
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malihaidari2023@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alihaidari079)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-ali-haidari-9a6572302)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/93793472918)
+
+---
+
+## 🧠 Developer Mindset
 
 > "First, make it work. Then make it right. Then make it fast." — Kent Beck
 
@@ -116,6 +99,4 @@
 - Every project is an opportunity to create something meaningful.
 - Continuous learning is the key to becoming a better developer.
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! Let's build something amazing together. 🚀\</b>
-\</p>
+**Thanks for visiting my profile! Let's build something amazing together. 🚀**
