@@ -1,5 +1,5 @@
 
-![Mohammad Ali Haidari Cover](./cover.png)
+![Mohammad Ali Haidari Cover](./covers.png)
 
 # 👋 Hi, I'm Mohammad Ali Haidari
 
