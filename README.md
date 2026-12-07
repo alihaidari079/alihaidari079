@@ -1,17 +1,19 @@
-&#x20;\<p align="center">   \<img src="./cover.png" alt="Mohammad Ali Haidari - Developer Cover" width="100%" /> \</p>
+&#x20;\<p align="center">   \<img src="./cover.png" alt="Mohammad Ali Haidari" width="100%" /> \</p>
 
 \<h1 align="center">Hi 👋, I'm Mohammad Ali Haidari\</h1>
 
 \<h3 align="center">💻 Full-Stack Developer | 📱 Mobile Application Developer\</h3>
 
-\<p align="center">   Building modern web and mobile applications with a focus on clean code, scalable systems, and practical solutions. \</p>
+\<p align="center">
+&#x20; Building modern web and mobile applications with a focus on clean code, scalable systems, and practical solutions.
+\</p>
 
 ---
 
 ### 👨‍💻 About Me
 
 - 🎓 Computer Science Student at Gharjistan University, Kabul
-- 💼 Full-Stack Developer with hands-on experience at Kabul Innovation Center (KIC)
+- 💼 Full-Stack Developer at Kabul Innovation Center (KIC)
 - 🌐 Experienced in Frontend and Backend Development
 - 📱 Mobile Application Development with Flutter and Firebase
 - 🗄️ Database Design, Management, and API Integration
@@ -33,19 +35,28 @@
 
 **🗄️ Databases**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb](https://skillicons.dev/icons?i=mysql,postgres,mongodb)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb](https://skillicons.dev/icons?i=mysql,postgres,mongodb)" />
+\</p>
 
 **📱 Mobile Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase](https://skillicons.dev/icons?i=flutter,dart,firebase)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase](https://skillicons.dev/icons?i=flutter,dart,firebase)" />
+\</p>
 
 **🎨 UI / UX**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=figma,photoshop](https://skillicons.dev/icons?i=figma,photoshop)" />   \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma,ps](https://skillicons.dev/icons?i=figma,ps)" />
+&#x20; \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)" />
+\</p>
 
 **🔧 Tools & Platforms**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
+\</p>
 
 ---
 
@@ -62,7 +73,7 @@
 
 ### 🏆 Achievements & Competitions
 
-- 🏅 Competitive Programming Competition — Ministry of Communications and Information Technology (MCIT), 2026
+- 🏅 Competitive Programming Competition — MCIT, Afghanistan (2026)
 - 💻 ICPC Asia Kabul Regional Contest, 8th Edition (2025)
 - 🧩 Represented Gharjistan University as a member of Team CodeSprint
 - 🏁 Competed among 67 teams in the ICPC regional contest
@@ -79,7 +90,20 @@
 
 ### 🌐 Connect With Me
 
-\<p align="center">   \<a href="mailto\:malihaidari2023\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/alihaidari079](https://github.com/alihaidari079)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/mohammad-ali-haidari-9a6572302](https://linkedin.com/in/mohammad-ali-haidari-9a6572302)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://wa.me/93793472918](https://wa.me/93793472918)">     \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="mailto\:malihaidari2023\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/alihaidari079](https://github.com/alihaidari079)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/mohammad-ali-haidari-9a6572302](https://linkedin.com/in/mohammad-ali-haidari-9a6572302)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://wa.me/93793472918](https://wa.me/93793472918)">
+&#x20;   \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -92,4 +116,6 @@
 - Every project is an opportunity to create something meaningful.
 - Continuous learning is the key to becoming a better developer.
 
-\<p align="center">   \<b>Thanks for visiting my profile! Let's build something amazing together. 🚀\</b> \</p>
+\<p align="center">
+&#x20; \<b>Thanks for visiting my profile! Let's build something amazing together. 🚀\</b>
+\</p>
