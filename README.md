@@ -61,13 +61,16 @@ Building modern web and mobile applications with a focus on clean code, scalable
 
 ---
 
-## 🧠 Developer Mindset
 
-> "First, make it work. Then make it right. Then make it fast." — Kent Beck
+## 🧠 My Philosophy
 
-- Every bug is a lesson.
-- Every challenge is an opportunity to grow.
-- Every project is an opportunity to create something meaningful.
-- Continuous learning is the key to becoming a better developer.
+> "Great software is built with curiosity, creativity, and a commitment to continuous improvement."
 
-**Thanks for visiting my profile! Let's build something amazing together. 🚀**
+- 💡 I believe every challenge is an opportunity to learn something new.
+- 💻 I focus on writing clean, maintainable, and efficient code.
+- 🚀 I enjoy turning ideas into practical web and mobile applications.
+- 🌱 I believe growth comes from building, experimenting, and never stopping learning.
+
+---
+
+**Thanks for stopping by! I'm always open to learning, collaborating, and building something impactful. 🚀**
